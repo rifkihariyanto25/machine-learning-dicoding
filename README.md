@@ -1,27 +1,27 @@
 # Machine Learning Dicoding
 
-Kumpulan notebook latihan dan proyek dari kelas machine learning di Dicoding. Materi mencakup persiapan data, supervised learning, dan unsupervised learning.
+A collection of practice notebooks and projects from machine learning classes on Dicoding. It covers data preparation, supervised learning, and unsupervised learning.
 
-## Isi Repositori
+## Repository Contents
 
-| Notebook | Pembahasan |
+| Notebook | Topic |
 |---|---|
-| `dicoding_ML_Class` | Pembersihan dan transformasi data |
-| `Supervised_Learning_Klasifikasi_Dicoding` | Klasifikasi churn pelanggan |
-| `Supervised_Learning_Regresi_Dicoding` | Regresi probabilitas banjir |
-| `Unsupervised_Learning_Clustering_Dicoding` | Clustering pelanggan mal dengan K-Means |
-| `Studi_Kasus_Overfitting_dan_Underfitting_Dicoding` | Deteksi dan penanganan overfitting pada decision tree |
-| `Studi_Kasus_Feature_Engineering_Dicoding` | Seleksi fitur, encoding, outlier, dan SMOTE |
-| `Studi_Kasus_Hyperparameter_Tuning_Dicoding` | Perbandingan Grid Search, Random Search, dan Bayesian Search |
-| `Membangun_Proyek_Machine_Learning_Dicoding` | Proyek akhir pada data transaksi daring: clustering dengan K-Means dan klasifikasi dengan decision tree |
+| `dicoding_ML_Class` | Data cleaning and transformation |
+| `Supervised_Learning_Klasifikasi_Dicoding` | Customer churn classification |
+| `Supervised_Learning_Regresi_Dicoding` | Flood probability regression |
+| `Unsupervised_Learning_Clustering_Dicoding` | Mall customer clustering with K-Means |
+| `Studi_Kasus_Overfitting_dan_Underfitting_Dicoding` | Detecting and handling overfitting in decision trees |
+| `Studi_Kasus_Feature_Engineering_Dicoding` | Feature selection, encoding, outliers, and SMOTE |
+| `Studi_Kasus_Hyperparameter_Tuning_Dicoding` | Comparison of Grid Search, Random Search, and Bayesian Search |
+| `Membangun_Proyek_Machine_Learning_Dicoding` | Final project on online transaction data: K-Means clustering and decision tree classification |
 
-## Teknologi
+## Tech Stack
 
 - Python
-- pandas, NumPy, dan scikit-learn
-- Matplotlib, Seaborn, dan Yellowbrick
-- imbalanced-learn dan scikit-optimize
+- pandas, NumPy, and scikit-learn
+- Matplotlib, Seaborn, and Yellowbrick
+- imbalanced-learn and scikit-optimize
 
-## Cara Menjalankan
+## Getting Started
 
-Buka notebook melalui GitHub, lalu pilih lencana Open in Colab. Sebagian notebook memerlukan dataset yang harus diunggah ke `/content` karena dataset tidak disertakan di repositori ini.
+Open a notebook on GitHub, then select the Open in Colab badge. Some notebooks need datasets uploaded to `/content` because the datasets are not included in this repository.
